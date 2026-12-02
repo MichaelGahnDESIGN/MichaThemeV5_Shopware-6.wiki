@@ -1,0 +1,10 @@
+# Changelog
+
+Die vollständige Liste steht im Repo: https://github.com/MichaelGahnDESIGN/MichaThemeV5_Shopware-6/blob/main/CHANGELOG.md
+
+Kurz:
+
+- **2.3.0:** Neuer gemeinsamer MGD-Baukasten (1.18).
+- **2.1.2:** Eine Plugin-Lizenz schaltet keine Themes mehr frei.
+- **2.1.1:** Aktueller Baukasten, einheitliche Version.
+- **1.6.0:** Neue Seite für Updates, „Weitere Plugins“ und „Installation melden“.

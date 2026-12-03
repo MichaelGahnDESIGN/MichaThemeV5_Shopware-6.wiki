@@ -2,6 +2,8 @@
 
 Admin öffnen: **Einstellungen, Erweiterungen, MichaThemeV5**.
 
+Oben rechts im dunklen Kopf wählst du, wie die Seite aussieht: **Automatisch**, **Hell** oder **Dunkel**. Das gilt nur im Admin, nicht in deinem Shop.
+
 | Reiter | Was du dort machst |
 |---|---|
 | Einstellungen | Design-Preset (Standard, Glas, Kompakt), Suche, „Einfach“ oder „Experte“, eigene Farben |

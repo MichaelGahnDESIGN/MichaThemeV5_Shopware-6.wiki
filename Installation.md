@@ -6,7 +6,7 @@ Du brauchst: Shopware 6.6 oder 6.7, PHP ab 8.2. Geprüft auf einem Demo-Shop mit
 
 ## Datei
 
-`MichaThemeV5.zip` aus dem [Release v2.3.0](https://github.com/MichaelGahnDESIGN/MichaThemeV5_Shopware-6/releases/tag/v2.3.0).
+`MichaThemeV5.zip` aus dem [Release v2.4.0](https://github.com/MichaelGahnDESIGN/MichaThemeV5_Shopware-6/releases/tag/v2.4.0).
 
 Zu jeder ZIP-Datei gibt es eine Datei mit der Endung `.sha256` (Prüfsumme). So prüfst du auf dem Mac im Terminal, ob die Datei unverändert ist:
 
